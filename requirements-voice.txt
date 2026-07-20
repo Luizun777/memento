@@ -1,0 +1,10 @@
+# Dependencias opcionales para notas de voz (ENABLE_VOICE=true).
+#
+# Ademas de este paquete de Python, necesitas instalar "ffmpeg" a nivel
+# de sistema operativo (por ejemplo: sudo apt install ffmpeg). ffmpeg no
+# se instala con pip, por lo que no aparece en este archivo.
+#
+# Instala estas dependencias con:
+#   pip install -r requirements-voice.txt
+
+pocketsphinx

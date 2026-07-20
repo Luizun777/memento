@@ -1,0 +1,21 @@
+# Entorno virtual de Python
+venv/
+
+# Variables de entorno (contiene secretos, nunca se sube)
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+
+# Cache y modelos (por ejemplo, de reconocimiento de voz)
+.cache/
+models/
+
+# Datos del bot (contienen informacion personal del usuario)
+data.json
+data.json.backup*
+*.backup*

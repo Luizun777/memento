@@ -1,0 +1,6 @@
+# Fuerza finales de linea LF para todo el repo, sin importar el sistema
+# operativo o la configuracion local de git de quien contribuya. Los
+# scripts de shell (install.sh, update.sh) necesitan LF para poder
+# ejecutarse en Linux; un CRLF accidental los rompe con un error de
+# interprete.
+* text=auto eol=lf
